@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="3" total="7" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-24T19:39:30 EDT" name="Suite" finished-at="2025-09-24T19:39:30 EDT" duration-ms="196">
+    <groups>
+      <group name="smoke">
+        <method signature="day1.Germanwords()[pri:0, instance:Test.day1@34a3d150]" name="Germanwords" class="Test.day1"/>
+        <method signature="day1.Frenchwords()[pri:0, instance:Test.day1@34a3d150]" name="Frenchwords" class="Test.day1"/>
+        <method signature="day2.method()[pri:0, instance:Test.day2@51399530]" name="method" class="Test.day2"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-09-24T19:39:30 EDT" name="Regression" finished-at="2025-09-24T19:39:30 EDT" duration-ms="97">
+      <class name="Test.day1">
+        <test-method signature="Germanwords()[pri:0, instance:Test.day1@34a3d150]" started-at="2025-09-24T19:39:30 EDT" name="Germanwords" finished-at="2025-09-24T19:39:30 EDT" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Germanwords -->
+        <test-method signature="Frenchwords()[pri:0, instance:Test.day1@34a3d150]" started-at="2025-09-24T19:39:30 EDT" name="Frenchwords" finished-at="2025-09-24T19:39:30 EDT" depends-on-methods="Test.day1.Germanwords" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Frenchwords -->
+        <test-method is-config="true" signature="classlowlevel()[pri:0, instance:Test.day1@34a3d150]" started-at="2025-09-24T19:39:30 EDT" name="classlowlevel" finished-at="2025-09-24T19:39:30 EDT" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- classlowlevel -->
+      </class> <!-- Test.day1 -->
+      <class name="Test.day2">
+        <test-method signature="method()[pri:0, instance:Test.day2@51399530]" started-at="2025-09-24T19:39:30 EDT" name="method" finished-at="2025-09-24T19:39:30 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+      </class> <!-- Test.day2 -->
+    </test> <!-- Regression -->
+    <test started-at="2025-09-24T19:39:30 EDT" name="TestNgnotes" finished-at="2025-09-24T19:39:30 EDT" duration-ms="6">
+      <class name="demopack.Tnotes">
+        <test-method signature="testnotes()[pri:0, instance:demopack.Tnotes@bcec361]" started-at="2025-09-24T19:39:30 EDT" name="testnotes" finished-at="2025-09-24T19:39:30 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testnotes -->
+      </class> <!-- demopack.Tnotes -->
+    </test> <!-- TestNgnotes -->
+  </suite> <!-- Suite -->
+</testng-results>

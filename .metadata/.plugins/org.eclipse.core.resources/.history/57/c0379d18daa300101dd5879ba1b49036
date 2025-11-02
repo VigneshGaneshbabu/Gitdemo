@@ -1,0 +1,40 @@
+package testreports;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver.SystemProperty;
+import org.testng.annotations.Test;
+import com.aventstack.extentreports.ExtentReports;
+import com.aventstack.extentreports.reporter.ExtentSparkReporter;
+
+public class BasicReport {
+	ExtentReports extent;
+	
+	@Test
+	public void config() 
+	{
+	String path=System.getProperty("user.dir")+"\\reports\\index.html";
+	ExtentSparkReporter report = new ExtentSparkReporter(path);
+	
+	
+	extent = new ExtentReports();
+	extent.attachReporter(report);
+	
+	}
+	
+	@Test
+	public void demotest() 
+	{
+		extent.createTest("demotest");
+		WebDriver driver = new ChromeDriver();
+		driver.get("https://www.udemy.com/");
+		driver.close();
+		extent.flush();
+		
+		
+	}
+	
+	
+	}
+
+
